@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Espace de téléchargement</title>
+</head>
+<body>
+    <h1>Espace de téléchargement</h1>
+    <p>Bienvenue sur la page de téléchargement.</p>
+
+    <h2>Documents disponibles</h2>
+
+    <p>
+        <a href="Calculatrice%202nde.pdf" download>
+            Télécharger Calculatrice 2nde
+        </a>
+    </p>
+
+    <p>
+        <a href="calculatrice.pdf" download>
+            Télécharger calculatrice
+        </a>
+    </p>
+</body>
+</html>
