@@ -2,24 +2,53 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Espace de téléchargement</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            padding: 25px;
+        }
+        h1 {
+            color: #204b80;
+            text-align: center;
+        }
+        .document {
+            background-color: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+        a {
+            display: inline-block;
+            background-color: #204b80;
+            color: white;
+            padding: 12px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
 </head>
 <body>
+
     <h1>Espace de téléchargement</h1>
-    <p>Bienvenue sur la page de téléchargement.</p>
 
-    <h2>Documents disponibles</h2>
+    <p>Vous pouvez télécharger les documents ci-dessous.</p>
 
-    <p>
+    <div class="document">
+        <h2>Calculatrice 2nde</h2>
         <a href="Calculatrice%202nde.pdf" download>
-            Télécharger Calculatrice 2nde
+            Télécharger le PDF
         </a>
-    </p>
+    </div>
 
-    <p>
+    <div class="document">
+        <h2>Calculatrice</h2>
         <a href="calculatrice.pdf" download>
-            Télécharger calculatrice
+            Télécharger le PDF
         </a>
-    </p>
+    </div>
+
 </body>
 </html>
